@@ -25,3 +25,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Claude Code project memory + settings (keep tracked)
+!.claude/
